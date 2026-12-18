@@ -4,6 +4,7 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
+    "homepage": "https://github.com/MartaTavera/L2_Practise1_calculator",
     "dev": "vite",
     "build": "vite build",
     "lint": "eslint .",
